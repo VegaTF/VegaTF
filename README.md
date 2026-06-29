@@ -20,4 +20,4 @@ I am a Full-Stack / Front-End Web Developer with a strong hybrid background that
 ---
 
 📬 **Connect with me:**
-- LinkedIn: [www.linkedin.com/in/jvegaz0/](www.linkedin.com/in/jvegaz0/)
+- LinkedIn: [linkedin.com/in/jvegaz0/](https://linkedin.com/in/jvegaz0/)
