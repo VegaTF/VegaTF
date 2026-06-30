@@ -11,11 +11,14 @@ I am a Full-Stack / Front-End Web Developer with a strong hybrid background that
 
 ### 🛠️ Tech Stack & Tools
 
-- **Languages:** JavaScript (ES6+), Java, Python, HTML5, CSS3, SQL.
-- **Frameworks & Libraries:** React, Angular, Spring Boot, Hibernate/JPA.
-- **Databases & Tools:** MySQL, MongoDB, DBeaver, IntelliJ IDEA, VS Code.
-- **Infrastructure & Cloud:** Microsoft Azure (AZ-900), Git, GitHub, Linux, Windows Server.
-- **Design & UI/UX:** Figma, Adobe Photoshop, Illustrator, InDesign.
+*   **Languages:** JavaScript (ES6+), Java, Python, HTML5, CSS3, SQL
+*   **Databases & Tools:** MySQL, DBeaver, IntelliJ IDEA, VS Code
+*   **Infrastructure & Cloud:** Microsoft Azure (AZ-900), Git, GitHub, Linux, Windows Server
+*   **Design & UI/UX:** Figma, Adobe Photoshop, Illustrator, InDesign
+
+#### 🚀 Currently Learning / In Progress:
+*   **Frameworks & Libraries:** React, Angular, Spring Boot
+*   **Databases:** MongoDB
 
 ---
 
