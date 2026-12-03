@@ -11,19 +11,20 @@ I am a Full-Stack / Front-End Web Developer with a strong hybrid background that
 
 ### 🛠️ Tech Stack & Tools
 
-*   **Frontend:** React, Three.js, JavaScript (ES6+), HTML5, CSS3, Vite
-*   **Backend Foundations:** Node.js, Express, Java, Python
-*   **Databases:** MySQL, SQL
-*   **Infrastructure & Cloud:** Microsoft Azure (AZ-900), Git, GitHub, Linux, Windows Server
-*   **Design & UI/UX:** Figma, Affinity, Adobe Photoshop, Illustrator, InDesign, Canva
+-   **Frontend:** React, Three.js, JavaScript (ES6+), HTML5, CSS3, Vite
+-   **WordPress & CMS:** Custom hybrid themes, Hierarchical CPTs, ACF/SCF, client-editable Gutenberg
+-   **Backend Foundations:** Node.js, Express, Java, Python
+-   **Databases:** MySQL, SQL
+-   **Infrastructure & Cloud:** Microsoft Azure (AZ-900), Git, GitHub, Linux, Windows Server
+-   **Design & UI/UX:** Figma, Affinity, Adobe Photoshop, Illustrator, InDesign, Canva
 
 ---
 
 ### 💻 What I'm currently working on & learning
 
-*   🌱 **Actively reinforcing my current stack and expanding my skills with Claude Code.**
-*   🔄 **Exploring enterprise frameworks:** Expanding my perspective by looking into Angular and Spring Boot.
-*   🎯 Ready to apply my Full-Stack knowledge in real-world scenarios.
+-   🌱 **Actively reinforcing my current stack and expanding my skills with Claude Code.**
+-   🔄 **Exploring enterprise frameworks:** Expanding my perspective by looking into Angular and Spring Boot.
+-   🎯 Ready to apply my Full-Stack knowledge in real-world scenarios.
 
 ---
 
